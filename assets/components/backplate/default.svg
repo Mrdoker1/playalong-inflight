@@ -1,0 +1,28 @@
+<svg width="1759" height="608" viewBox="0 0 1759 608" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Backplate - Default" clip-path="url(#clip0_74_4052)">
+<path id="Vector" d="M4 75C564 192.5 1695.25 197.247 2259 63V916.43H4V75Z" fill="url(#paint0_linear_74_4052)"/>
+<path id="Vector_2" d="M0.0078125 81.9297C680 181.5 1526.97 217.079 2272.01 47.3311" stroke-width="14" stroke="url(#paint1_linear_74_4052)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_74_4052" x1="9.00781" y1="168.929" x2="2264.01" y2="168.929" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A1663" stop-opacity="0"/>
+<stop offset="0.3" stop-color="#16309F"/>
+<stop offset="0.6" stop-color="#2446D0"/>
+<stop offset="1" stop-color="#0C1A70"/>
+</linearGradient>
+<linearGradient id="paint1_linear_74_4052" x1="9.40352" y1="-30.8254" x2="2264.37" y2="-30.8254" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A1663" stop-opacity="0"/>
+<stop offset="0.15" stop-color="#FFF0A4"/>
+<stop offset="0.28" stop-color="#FFE161"/>
+<stop offset="0.42" stop-color="#DB7101"/>
+<stop offset="0.55" stop-color="#FFE691"/>
+<stop offset="0.7" stop-color="#F4C31F"/>
+<stop offset="0.82" stop-color="#E78000"/>
+<stop offset="0.92" stop-color="#F5F08B"/>
+<stop offset="1" stop-color="#D87000"/>
+</linearGradient>
+<clipPath id="clip0_74_4052">
+<rect width="1759" height="608" fill="white"/>
+</clipPath>
+</defs>
+</svg>
